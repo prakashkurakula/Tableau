@@ -1962,4 +1962,415 @@ These concepts are useful for data analysis, dashboard development, business int
 
 **Learning Goal:** Continue practicing Tableau charts, calculated fields, LOD expressions, filters, and interactive dashboards using real-world datasets.
 
+# Tableau 
 
+# 📊 Tableau – Scatter Plots, Line Charts, Area Charts & Alignments
+
+## 📌 Introduction
+
+Tableau is a powerful data visualization tool used to analyze data and create interactive dashboards and reports.
+
+Today, I learned about the following visualization concepts in Tableau:
+
+1. Scatter Plot
+2. Line Chart
+3. Area Chart
+4. Alignments
+
+These visualizations help analyze relationships between variables, identify trends, compare performance, and present data effectively.
+
+---
+
+# 1. Scatter Plot
+
+## 📖 What is a Scatter Plot?
+
+A Scatter Plot is a data visualization technique used to identify the relationship between two numerical variables.
+
+It represents individual data points using dots on a two-dimensional graph.
+
+- X-axis: Represents the first numerical measure.
+- Y-axis: Represents the second numerical measure.
+- Each dot: Represents an individual data point or record.
+
+## 🎯 Purpose of Scatter Plots
+
+- Identify relationships between two numerical variables.
+- Understand positive and negative correlations.
+- Identify outliers in datasets.
+- Analyze patterns and distributions.
+- Compare two measures.
+
+## 📊 Types of Relationships
+
+### 1. Positive Correlation
+
+When one variable increases, the other variable also tends to increase.
+
+**Example:** As advertising expenses increase, sales may also increase.
+
+### 2. Negative Correlation
+
+When one variable increases, the other variable tends to decrease.
+
+**Example:** As product prices increase, customer demand may decrease.
+
+### 3. No Correlation
+
+When there is no clear relationship between two variables.
+
+**Example:** Employee ID and monthly sales may have no meaningful relationship.
+
+## 🛠️ How to Create a Scatter Plot in Tableau
+
+1. Open Tableau and connect to your dataset.
+2. Drag `Sales` into Columns.
+3. Drag `Profit` into Rows.
+4. Select the Scatter Plot visualization from Show Me, or choose Circle from the Marks card.
+5. Drag a dimension such as `Category` or `Sub-Category` into Color.
+6. Drag `Product Name` into Detail if you want individual product-level marks.
+7. Add labels or tooltips to display additional information.
+
+## 📌 Important Tableau Features
+
+- **Color:** Differentiate categories using colors.
+- **Size:** Represent another numerical measure using circle sizes.
+- **Detail:** Display individual records.
+- **Tooltip:** Show additional information when hovering over a data point.
+- **Trend Line:** Identify the overall relationship between two variables.
+
+## 💡 Scenario-Based Examples
+
+**Scenario 1: Sales vs Profit Analysis**
+
+A company wants to understand whether products generating higher sales also generate higher profits.
+
+- Columns: Sales
+- Rows: Profit
+- Color: Category
+
+**Business Insight:** Identify products with high sales but low profits.
+
+**Scenario 2: Discount vs Profit Analysis**
+
+A company wants to understand how discounts affect profitability.
+
+- Columns: Discount
+- Rows: Profit
+- Color: Category
+
+**Business Insight:** Identify whether higher discounts are associated with lower profits.
+
+**Scenario 3: Sales vs Quantity Analysis**
+
+A business wants to understand the relationship between the number of products sold and total sales.
+
+- Columns: Quantity
+- Rows: Sales
+
+**Business Insight:** Identify products or transactions generating higher sales.
+
+---
+
+# 2. Line Chart
+
+## 📖 What is a Line Chart?
+
+A Line Chart is a visualization used to represent data trends over a continuous period of time.
+
+It connects individual data points using straight lines to show increases, decreases, and fluctuations.
+
+Line charts are especially useful for analyzing time-series data.
+
+## 🎯 Purpose of Line Charts
+
+- Analyze trends over time.
+- Compare performance across different periods.
+- Identify growth and decline.
+- Monitor business performance.
+- Understand seasonal patterns.
+
+## 🛠️ How to Create a Line Chart in Tableau
+
+1. Open Tableau and connect to your dataset.
+2. Drag `Order Date` into Columns.
+3. Select the required date level, such as Month, Quarter, or Year.
+4. Drag `Sales` into Rows.
+5. Select Line from the Marks card or Show Me.
+6. Drag `Category` into Color to compare different categories.
+7. Customize labels, colors, and tooltips.
+
+## 📌 Types of Line Charts
+
+### 1. Single Line Chart
+
+Displays the trend of one measure over time.
+
+**Example:** Monthly Sales Analysis.
+
+### 2. Multiple Line Chart
+
+Displays multiple lines to compare different categories or groups.
+
+**Example:** Comparing monthly sales across Furniture, Technology, and Office Supplies.
+
+### 3. Dual-Axis Line Chart
+
+Displays two different measures using separate axes in the same visualization.
+
+**Example:** Comparing Sales and Profit over time.
+
+## 💡 Scenario-Based Examples
+
+**Scenario 1: Monthly Sales Analysis**
+
+A retail company wants to understand its monthly sales performance.
+
+- Columns: Order Date (Month)
+- Rows: Sales
+- Marks: Line
+
+**Business Insight:** Identify months with the highest and lowest sales.
+
+**Scenario 2: Category-Wise Sales Comparison**
+
+A company wants to compare sales performance across different product categories.
+
+- Columns: Order Date (Month)
+- Rows: Sales
+- Color: Category
+
+**Business Insight:** Understand which category performs better over time.
+
+**Scenario 3: Profit Trend Analysis**
+
+A business wants to analyze whether its profit is increasing or decreasing annually.
+
+- Columns: Order Date (Year)
+- Rows: Profit
+
+**Business Insight:** Identify long-term profitability trends.
+
+---
+
+# 3. Area Chart
+
+## 📖 What is an Area Chart?
+
+An Area Chart is a visualization that displays quantitative values over time using lines with the area below the lines filled with color.
+
+It is similar to a Line Chart, but the area beneath the line is shaded.
+
+Area charts help understand trends and the contribution of different categories to the total.
+
+## 🎯 Purpose of Area Charts
+
+- Analyze changes over time.
+- Compare the contribution of different categories.
+- Understand cumulative values.
+- Identify growth and decline.
+- Visualize overall business performance.
+
+## 🛠️ How to Create an Area Chart in Tableau
+
+1. Open Tableau and connect to your dataset.
+2. Drag `Order Date` into Columns.
+3. Select Month or Year.
+4. Drag `Sales` into Rows.
+5. Select Area from the Marks card or Show Me.
+6. Drag `Category` into Color to differentiate categories.
+7. Adjust colors and formatting.
+
+## 📌 Types of Area Charts
+
+### 1. Basic Area Chart
+
+Displays one measure over time with the area below the line filled.
+
+**Example:** Monthly Sales Trend.
+
+### 2. Stacked Area Chart
+
+Displays multiple categories stacked on top of each other.
+
+It helps understand both total values and individual category contributions.
+
+**Example:** Monthly sales contribution from different product categories.
+
+### 3. 100% Stacked Area Chart
+
+Displays the percentage contribution of different categories to the total over time.
+
+Each time period represents 100%.
+
+**Example:** Percentage contribution of Furniture, Technology, and Office Supplies to total sales.
+
+## 💡 Scenario-Based Examples
+
+**Scenario 1: Monthly Sales Growth**
+
+A company wants to visualize its monthly sales growth.
+
+- Columns: Order Date (Month)
+- Rows: Sales
+- Marks: Area
+
+**Business Insight:** Identify periods of increasing and decreasing sales.
+
+**Scenario 2: Category-Wise Sales Contribution**
+
+A retail business wants to understand how different categories contribute to total sales.
+
+- Columns: Order Date (Month)
+- Rows: Sales
+- Color: Category
+- Marks: Area
+
+**Business Insight:** Identify which product category contributes the most to overall sales.
+
+**Scenario 3: Profit Contribution Analysis**
+
+A company wants to compare the contribution of different product categories to total profit over time.
+
+- Columns: Order Date (Month)
+- Rows: Profit
+- Color: Category
+- Marks: Area
+
+**Business Insight:** Understand which categories contribute most to profitability.
+
+---
+
+# 4. Alignments in Tableau
+
+## 📖 What is Alignment?
+
+Alignment in Tableau refers to positioning and arranging text, numbers, labels, and visual elements within a worksheet or dashboard.
+
+Proper alignment makes reports and dashboards organized, readable, and professional.
+
+It helps users understand information quickly.
+
+## 🎯 Purpose of Alignments
+
+- Improve dashboard appearance.
+- Organize text and numerical values.
+- Improve readability.
+- Maintain consistency across worksheets.
+- Create professional reports.
+
+## 📌 Types of Alignments
+
+### 1. Horizontal Alignment
+
+Controls the positioning of content from left to right.
+
+Common options:
+
+- Left Alignment
+- Center Alignment
+- Right Alignment
+
+### 2. Vertical Alignment
+
+Controls the positioning of content from top to bottom.
+
+Common options:
+
+- Top Alignment
+- Middle Alignment
+- Bottom Alignment
+
+## 🛠️ How to Apply Alignment in Tableau
+
+1. Open a Tableau worksheet.
+2. Select the required worksheet or dashboard.
+3. Open the Format menu.
+4. Select Alignment.
+5. Choose the required field or pane.
+6. Set the horizontal alignment.
+7. Set the vertical alignment.
+8. Apply the formatting changes.
+
+## 💡 Scenario-Based Examples
+
+**Scenario 1: Sales Report**
+
+A company wants to display sales figures in a professional table.
+
+- Align numerical sales values to the right.
+- Align product names to the left.
+- Center important column headings.
+
+**Business Insight:** Makes financial reports easier to read.
+
+**Scenario 2: Dashboard KPI Presentation**
+
+A business wants to display Total Sales, Total Profit, and Total Orders in a dashboard.
+
+- Center KPI titles.
+- Center KPI values.
+- Maintain consistent spacing.
+
+**Business Insight:** Improves dashboard presentation and readability.
+
+**Scenario 3: Regional Performance Table**
+
+A company wants to compare sales across different regions.
+
+- Align region names to the left.
+- Align sales values to the right.
+- Center column headers.
+
+**Business Insight:** Makes regional comparisons easier.
+
+---
+
+# 5. Difference Between Scatter Plot, Line Chart and Area Chart
+
+| Feature | Scatter Plot | Line Chart | Area Chart |
+|---|---|---|---|
+| Main Purpose | Relationship analysis | Trend analysis | Trend and contribution analysis |
+| Visualization | Dots | Connected lines | Filled areas |
+| X-axis | Numerical variable | Usually time | Usually time |
+| Y-axis | Numerical variable | Measure | Measure |
+| Best For | Correlation | Growth trends | Cumulative trends |
+| Example | Sales vs Profit | Monthly Sales | Category-wise Sales |
+
+---
+
+# 6. Real-Time Business Applications
+
+| Visualization | Business Application |
+|---|---|
+| Scatter Plot | Analyze Sales vs Profit |
+| Line Chart | Monitor Monthly Revenue |
+| Area Chart | Analyze Category-Wise Sales Contribution |
+| Alignment | Improve Dashboard Presentation |
+
+---
+
+# 7. Key Takeaways
+
+- Scatter Plots help identify relationships between numerical variables.
+- Line Charts help analyze trends and changes over time.
+- Area Charts help visualize trends and category contributions.
+- Stacked Area Charts help compare cumulative values.
+- 100% Stacked Area Charts help compare percentage contributions.
+- Alignments improve the readability and presentation of Tableau dashboards.
+
+---
+
+# 8. Conclusion
+
+Today, I learned how to create and customize Scatter Plots, Line Charts, and Area Charts in Tableau.
+
+I also learned how to use alignment options to improve the presentation of worksheets and dashboards.
+
+These concepts are important for data analysis because they help transform raw data into meaningful visual insights and support better business decision-making.
+
+**Tools Used:** Tableau
+
+**Dataset:** Sample Superstore Dataset
+
+**Topics Covered:** Scatter Plot, Line Chart, Area Chart, and Alignments.
